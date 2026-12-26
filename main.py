@@ -1,5 +1,8 @@
+"""One-sentence excuse from an umbrella that failed in the rain."""
+
 import os
 
+# The crosswind, station, and nine o'clock details pin the blame on a specific rushed moment.
 ENTRY = (
     "In my defense, you tilted me into that crosswind outside the station "
     "before your nine o'clock, and I have eight thin ribs and one rusty "
